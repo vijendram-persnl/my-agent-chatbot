@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choose Your Plan - AI Chatbot</title>
+    <link rel="stylesheet" href="plan-selection.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 Choose Your Plan</h1>
+            <p class="subtitle">Select the plan that best fits your needs</p>
+        </header>
+
+        <div class="plans-container">
+            <div class="plan-card" data-plan="basic">
+                <div class="plan-header">
+                    <h2>Basic</h2>
+                    <p class="plan-price">Free</p>
+                </div>
+                <div class="plan-features">
+                    <h3>Features:</h3>
+                    <ul>
+                        <li>✓ General Use</li>
+                        <li>✓ Standard Chat Interface</li>
+                        <li>✓ Basic AI Responses</li>
+                        <li>✓ Chat History</li>
+                    </ul>
+                </div>
+                <button class="select-btn" onclick="selectPlan('basic')">Select Basic</button>
+            </div>
+
+            <div class="plan-card featured" data-plan="advance">
+                <div class="badge">Popular</div>
+                <div class="plan-header">
+                    <h2>Advance</h2>
+                    <p class="plan-price">$9.99/mo</p>
+                </div>
+                <div class="plan-features">
+                    <h3>Features:</h3>
+                    <ul>
+                        <li>✓ General Use</li>
+                        <li>✓ Build Knowledge Base</li>
+                        <li>✓ Custom Training</li>
+                        <li>✓ Advanced AI Models</li>
+                        <li>✓ Priority Support</li>
+                    </ul>
+                </div>
+                <button class="select-btn" onclick="selectPlan('advance')">Select Advance</button>
+            </div>
+
+            <div class="plan-card" data-plan="professional">
+                <div class="plan-header">
+                    <h2>Professional</h2>
+                    <p class="plan-price">$29.99/mo</p>
+                </div>
+                <div class="plan-features">
+                    <h3>Features:</h3>
+                    <ul>
+                        <li>✓ General Use</li>
+                        <li>✓ Build Knowledge Base</li>
+                        <li>✓ Make Transactions</li>
+                        <li>✓ API Access</li>
+                        <li>✓ White-label Options</li>
+                        <li>✓ 24/7 Premium Support</li>
+                    </ul>
+                </div>
+                <button class="select-btn" onclick="selectPlan('professional')">Select Professional</button>
+            </div>
+        </div>
+
+        <div class="skip-section">
+            <button class="skip-btn" onclick="skipSelection()">Skip for now</button>
+        </div>
+    </div>
+
+    <div id="loadingOverlay" class="loading-overlay hidden">
+        <div class="spinner"></div>
+        <p>Setting up your plan...</p>
+    </div>
+
+    <script src="plan-selection.js"></script>
+</body>
+</html>

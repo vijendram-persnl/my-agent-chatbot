@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+*.log
+.env
+.amplify/
+amplify/
+.vscode/
+dist/
+build/
+package-lock.json

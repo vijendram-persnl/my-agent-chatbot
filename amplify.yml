@@ -1,0 +1,26 @@
+version: 1
+backend:
+  phases:
+    build:
+      commands:
+        - npm ci
+        - echo "Backend build completed"
+frontend:
+  phases:
+    preBuild:
+      commands:
+        - npm ci
+    build:
+      commands:
+        - echo "No build step required for static frontend"
+  artifacts:
+    baseDirectory: /
+    files:
+      - '*.html'
+      - '*.css'
+      - '*.js'
+      - '!server.js'
+      - '!node_modules/**/*'
+  cache:
+    paths:
+      - node_modules/**/*
